@@ -1,0 +1,26 @@
+{
+  "name": "simevac-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Estructura inicial del Front End de SIMEVAC (Asignación III - UAPA). Sin funcionalidades programadas.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.18.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.7"
+  }
+}
